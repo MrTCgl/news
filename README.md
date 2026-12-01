@@ -1,4 +1,49 @@
 # news
+
+MrTCgl projelerinin ortak duyuru dosyalari ve gizlilik politikalari.
 Public announcement files and privacy policies for MrTCgl apps.
-- `<app>.json`: in-app announcement (empty `id` = nothing shown)
-- `privacy/<app>.md`: privacy policy
+
+- `<proje>.json`: o projenin duyurusu (bos `id` = duyuru yok)
+- `privacy/<app>.md`: gizlilik politikasi
+
+## Duyuru dosyalari
+
+| Dosya | Proje | Nasil gorunur |
+|---|---|---|
+| `emlakederi.json` | Emlak Ederi (web) | Ustte bant, kullanici kapatana kadar durur |
+| `eonpedia.json` | EONpedia (web + Android TWA) | Ustte bant, kullanici kapatana kadar durur |
+| `durakbul.json` | DurakBul | Web'de ustte bant, Android uygulamasinda acilista popup |
+| `nabkap.json` | NabKap | Acilista popup |
+| `lingoball.json` | LingoBall | Acilista popup |
+| `3cushionclub.json` | 3 Cushion Club | Acilista popup |
+
+Uygulamalar dosyayi su adresten okur:
+`https://raw.githubusercontent.com/MrTCgl/news/main/<proje>.json`
+Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulama guncellemesi gerekmez.
+
+## Bicim (her dosyada ayni)
+
+```json
+{
+  "id": "2026-12-yeni-paket",
+  "title": { "tr": "Yeni kelime paketi", "en": "New word pack" },
+  "text": { "tr": "500 yeni kelime eklendi.", "en": "500 new words added." },
+  "url": "https://ornek.com",
+  "linkText": { "tr": "Ayrintilar", "en": "Details" },
+  "start": "2026-12-01",
+  "end": "2026-12-31"
+}
+```
+
+- `id`: her yeni duyuruda DEGISMELI. Kullanici bir `id`'yi kapatinca o duyuruyu bir daha gormez. Bos `id` = duyuru yok.
+- `title`: istege bagli (bantta kisa etiket, popup'ta baslik).
+- `text`: zorunlu. Dil kodu bulunmazsa `en`, o da yoksa duyuru gosterilmez. Uygulama baska dilleri de (`de`, `fr`...) okuyabilir.
+- `url`, `linkText`: istege bagli; yalniz `https://` baglanti.
+- `start`, `end`: istege bagli, `YYYY-AA-GG` (Turkiye saati). Bos = hemen / suresiz.
+- Duyuruyu kaldirmak: `id`'yi bosalt (`""`).
+
+## Akis
+
+Murat, proje envanteri projesinde Claude'a "X icin duyuru: ..." yazar.
+Claude TR/EN metni hazirlar, onay alinca ilgili dosyayi `main`'e isler ve
+Uygulama Envanteri tablosunda o projenin "Duyuru sistemi" hucresine son duyuruyu yazar.
