@@ -1,9 +1,18 @@
 {
-  "id": "",
-  "title": { "tr": "", "en": "" },
-  "text": { "tr": "", "en": "" },
-  "url": "",
-  "linkText": { "tr": "", "en": "" },
+  "id": "durakbul-2026-11",
+  "title": {
+    "tr": "Yeni",
+    "en": "New"
+  },
+  "text": {
+    "tr": "DurakBul · İzmir'de yakınındaki durağı ve hattını bul, otobüsünü canlı izle.",
+    "en": "DurakBul · Find nearby stops and lines in İzmir, track your bus live."
+  },
+  "url": "https://durakbul.com",
+  "linkText": {
+    "tr": "durakbul.com",
+    "en": "durakbul.com"
+  },
   "start": "",
   "end": ""
 }
