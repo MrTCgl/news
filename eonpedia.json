@@ -5,37 +5,15 @@
     "en": "Sister projects"
   },
   "text": {
-    "tr": "LingoBall: Neon bir tünelde top yuvarlayıp kelime yakaladığın sakin bir dil oyunu. PendulArt: Sarkaçla boya akıtıp soyut tablolar üreten bir uygulama. Tonvas: Telefonda yağlı, akrilik ve sulu boya ile resim yapma uygulaması.",
-    "en": "LingoBall: a calm language game where you roll a ball through a neon tunnel and catch words. PendulArt: swing a pendulum of paint and create abstract art. Tonvas: paint with oils, acrylics and watercolours on your phone."
+    "tr": "[**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball): Neon bir tünelde top yuvarlayıp kelime yakaladığın sakin bir dil oyunu. [LingoBall'u indir →](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\n[**PendulArt**](https://pendulart.com): Sarkaçla boya akıtıp soyut tablolar üreten bir uygulama. [pendulart.com →](https://pendulart.com)\n[**Tonvas**](https://tonvas.app): Telefonda yağlı, akrilik ve sulu boya ile resim yapma uygulaması. [tonvas.app →](https://tonvas.app)",
+    "en": "[**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball): a calm language game where you roll a ball through a neon tunnel and catch words. [Get LingoBall →](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\n[**PendulArt**](https://pendulart.com): swing a pendulum of paint and create abstract art. [pendulart.com →](https://pendulart.com)\n[**Tonvas**](https://tonvas.app): paint with oils, acrylics and watercolours on your phone. [tonvas.app →](https://tonvas.app)"
   },
   "url": "",
   "linkText": {
     "tr": "",
     "en": ""
   },
-  "links": [
-    {
-      "label": {
-        "tr": "LingoBall'u indir",
-        "en": "Get LingoBall"
-      },
-      "url": "https://play.google.com/store/apps/details?id=com.nabkap.lingoball"
-    },
-    {
-      "label": {
-        "tr": "pendulart.com",
-        "en": "pendulart.com"
-      },
-      "url": "https://pendulart.com"
-    },
-    {
-      "label": {
-        "tr": "tonvas.app",
-        "en": "tonvas.app"
-      },
-      "url": "https://tonvas.app"
-    }
-  ],
+  "links": [],
   "start": "",
   "end": ""
 }
