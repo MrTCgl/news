@@ -56,5 +56,5 @@ sablonu ilgili `<proje>.json`'a kopyala ve `id`'yi degistir (ayni id bir daha go
 
 | Sablon | Ne | Ilk kullanim |
 |---|---|---|
-| `kardes-projeler.json` | LingoBall + PendulArt + Tonvas tanitimi (TR/EN, 3 satir, isimler ve satir sonlari baglanti) | EONpedia, 1 Ara 2026 |
+| `kardes-projeler.json` | LingoBall + PendulArt + Tonvas tanitimi (TR/EN, 3 satir: "aciklama: Ad", ad renkli ve tiklanir) | EONpedia, 1 Ara 2026 |
 | `kardes-projeler-durakbul.json` | Ayni tanitim + DurakBul (4 satir) | Emlak Ederi, 1 Ara 2026 |
