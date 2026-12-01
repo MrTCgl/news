@@ -37,7 +37,7 @@ Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulam
 
 - `id`: her yeni duyuruda DEGISMELI. Kullanici bir `id`'yi kapatinca o duyuruyu bir daha gormez. Bos `id` = duyuru yok.
 - `title`: istege bagli (bantta kisa etiket, popup'ta baslik).
-- `text`: zorunlu. Dil kodu bulunmazsa `en`, o da yoksa duyuru gosterilmez. Uygulama baska dilleri de (`de`, `fr`...) okuyabilir.
+- `text`: zorunlu. `\n` yeni satir; `**kalin**` vurgu renginde; `[yazi](https://...)` baglanti (`[**Isim**](url)` = renkli, tiklanabilir isim). Bu bicimlemeyi simdilik yalniz EONpedia bandi isler. Dil kodu bulunmazsa `en`, o da yoksa duyuru gosterilmez. Uygulama baska dilleri de (`de`, `fr`...) okuyabilir.
 - `url`, `linkText`: istege bagli; yalniz `https://` baglanti.
 - `links`: istege bagli, birden cok baglanti: `[{"label": {"tr": "...", "en": "..."}, "url": "https://..."}]`. Simdilik yalniz EONpedia bandi okur; digerleri yalniz `url`'yi gosterir.
 - `start`, `end`: istege bagli, `YYYY-AA-GG` (Turkiye saati). Bos = hemen / suresiz.
@@ -56,4 +56,4 @@ sablonu ilgili `<proje>.json`'a kopyala ve `id`'yi degistir (ayni id bir daha go
 
 | Sablon | Ne | Ilk kullanim |
 |---|---|---|
-| `kardes-projeler.json` | LingoBall + PendulArt + Tonvas tanitimi (TR/EN, 3 baglanti) | EONpedia, 1 Ara 2026 |
+| `kardes-projeler.json` | LingoBall + PendulArt + Tonvas tanitimi (TR/EN, 3 satir, isimler ve satir sonlari baglanti) | EONpedia, 1 Ara 2026 |
