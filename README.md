@@ -39,6 +39,7 @@ Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulam
 - `title`: istege bagli (bantta kisa etiket, popup'ta baslik).
 - `text`: zorunlu. Dil kodu bulunmazsa `en`, o da yoksa duyuru gosterilmez. Uygulama baska dilleri de (`de`, `fr`...) okuyabilir.
 - `url`, `linkText`: istege bagli; yalniz `https://` baglanti.
+- `links`: istege bagli, birden cok baglanti: `[{"label": {"tr": "...", "en": "..."}, "url": "https://..."}]`. Simdilik yalniz EONpedia bandi okur; digerleri yalniz `url`'yi gosterir.
 - `start`, `end`: istege bagli, `YYYY-AA-GG` (Turkiye saati). Bos = hemen / suresiz.
 - Duyuruyu kaldirmak: `id`'yi bosalt (`""`).
 
@@ -47,3 +48,12 @@ Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulam
 Murat, proje envanteri projesinde Claude'a "X icin duyuru: ..." yazar.
 Claude TR/EN metni hazirlar, onay alinca ilgili dosyayi `main`'e isler ve
 Uygulama Envanteri tablosunda o projenin "Duyuru sistemi" hucresine son duyuruyu yazar.
+
+## Sablonlar
+
+`sablonlar/` altinda tekrar kullanilabilir duyuru metinleri durur. Yeniden yayinlamak icin
+sablonu ilgili `<proje>.json`'a kopyala ve `id`'yi degistir (ayni id bir daha gosterilmez).
+
+| Sablon | Ne | Ilk kullanim |
+|---|---|---|
+| `kardes-projeler.json` | LingoBall + PendulArt + Tonvas tanitimi (TR/EN, 3 baglanti) | EONpedia, 1 Ara 2026 |

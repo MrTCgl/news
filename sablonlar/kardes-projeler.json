@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-kardes-projeler",
+  "title": {
+    "tr": "Kardeş projeler",
+    "en": "Sister projects"
+  },
+  "text": {
+    "tr": "LingoBall: Neon bir tünelde top yuvarlayıp kelime yakaladığın sakin bir dil oyunu. PendulArt: Sarkaçla boya akıtıp soyut tablolar üreten bir uygulama. Tonvas: Telefonda yağlı, akrilik ve sulu boya ile resim yapma uygulaması.",
+    "en": "LingoBall: a calm language game where you roll a ball through a neon tunnel and catch words. PendulArt: swing a pendulum of paint and create abstract art. Tonvas: paint with oils, acrylics and watercolours on your phone."
+  },
+  "url": "",
+  "linkText": {
+    "tr": "",
+    "en": ""
+  },
+  "links": [
+    {
+      "label": {
+        "tr": "LingoBall'u indir",
+        "en": "Get LingoBall"
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.nabkap.lingoball"
+    },
+    {
+      "label": {
+        "tr": "pendulart.com",
+        "en": "pendulart.com"
+      },
+      "url": "https://pendulart.com"
+    },
+    {
+      "label": {
+        "tr": "tonvas.app",
+        "en": "tonvas.app"
+      },
+      "url": "https://tonvas.app"
+    }
+  ],
+  "start": "",
+  "end": ""
+}
