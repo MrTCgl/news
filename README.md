@@ -39,6 +39,7 @@ Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulam
 - `title`: istege bagli (bantta kisa etiket, popup'ta baslik).
 - `text`: zorunlu. Dil kodu bulunmazsa `en`, o da yoksa duyuru gosterilmez. Uygulama baska dilleri de (`de`, `fr`...) okuyabilir.
 - `url`, `linkText`: istege bagli; yalniz `https://` baglanti.
+- `links`: istege bagli, birden cok baglanti: `[{"label": {"tr": "...", "en": "..."}, "url": "https://..."}]`. Simdilik yalniz EONpedia bandi okur; digerleri yalniz `url`'yi gosterir.
 - `start`, `end`: istege bagli, `YYYY-AA-GG` (Turkiye saati). Bos = hemen / suresiz.
 - Duyuruyu kaldirmak: `id`'yi bosalt (`""`).
 
