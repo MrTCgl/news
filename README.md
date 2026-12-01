@@ -48,3 +48,12 @@ Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulam
 Murat, proje envanteri projesinde Claude'a "X icin duyuru: ..." yazar.
 Claude TR/EN metni hazirlar, onay alinca ilgili dosyayi `main`'e isler ve
 Uygulama Envanteri tablosunda o projenin "Duyuru sistemi" hucresine son duyuruyu yazar.
+
+## Sablonlar
+
+`sablonlar/` altinda tekrar kullanilabilir duyuru metinleri durur. Yeniden yayinlamak icin
+sablonu ilgili `<proje>.json`'a kopyala ve `id`'yi degistir (ayni id bir daha gosterilmez).
+
+| Sablon | Ne | Ilk kullanim |
+|---|---|---|
+| `kardes-projeler.json` | LingoBall + PendulArt + Tonvas tanitimi (TR/EN, 3 baglanti) | EONpedia, 1 Ara 2026 |
