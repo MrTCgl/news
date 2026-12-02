@@ -1,9 +1,30 @@
 {
-  "id": "",
-  "title": { "tr": "", "en": "" },
-  "text": { "tr": "", "en": "" },
-  "url": "",
-  "linkText": { "tr": "", "en": "" },
+  "id": "2026-12-eonpedia-1",
+  "title": {
+    "en": "EONpedia",
+    "de": "EONpedia",
+    "fr": "EONpedia",
+    "es": "EONpedia",
+    "it": "EONpedia",
+    "tr": "EONpedia"
+  },
+  "text": {
+    "en": "EONpedia: 13.8 billion years, from the Big Bang to today, on one visual timeline.",
+    "de": "EONpedia: 13,8 Milliarden Jahre, vom Urknall bis heute, auf einer anschaulichen Zeitleiste.",
+    "fr": "EONpedia : 13,8 milliards d’années, du Big Bang à aujourd’hui, sur une frise chronologique visuelle.",
+    "es": "EONpedia: 13 800 millones de años, del Big Bang a hoy, en una línea de tiempo visual.",
+    "it": "EONpedia: 13,8 miliardi di anni, dal Big Bang a oggi, su una linea del tempo visiva.",
+    "tr": "EONpedia: Büyük Patlama'dan bugüne 13,8 milyar yıl, tek bir görsel zaman çizgisinde."
+  },
+  "url": "https://eonpedia.com",
+  "linkText": {
+    "en": "Visit",
+    "de": "Ansehen",
+    "fr": "Découvrir",
+    "es": "Visitar",
+    "it": "Visita",
+    "tr": "Göz at"
+  },
   "start": "",
   "end": ""
 }
