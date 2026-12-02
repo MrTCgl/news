@@ -37,7 +37,7 @@ Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulam
 
 - `id`: her yeni duyuruda DEGISMELI. Kullanici bir `id`'yi kapatinca o duyuruyu bir daha gormez. Bos `id` = duyuru yok.
 - `title`: istege bagli (bantta kisa etiket, popup'ta baslik).
-- `text`: zorunlu. `\n` yeni satir; `**kalin**` vurgu renginde; `[yazi](https://...)` baglanti (`[**Isim**](url)` = renkli, tiklanabilir isim). Bu bicimlemeyi simdilik yalniz EONpedia bandi isler. Dil kodu bulunmazsa `en`, o da yoksa duyuru gosterilmez. Uygulama baska dilleri de (`de`, `fr`...) okuyabilir.
+- `text`: zorunlu. `\n` yeni satir; `**kalin**` vurgu renginde; `[yazi](https://...)` baglanti (`[**Isim**](url)` = renkli, tiklanabilir isim). Bu bicimlemeyi simdilik yalniz EONpedia bandi isler. Dil kodu bulunmazsa `en`, o da yoksa duyuru gosterilmez. Uygulama baska dilleri de (`de`, `fr`...) okuyabilir. **EONpedia 11 dilde calisir** (`tr en de fr es pt it ja ko ar hi`): bandi secili arayuz dilinde gosterir, o dil yoksa `en`. Bu yuzden `eonpedia.json`'da `title` ve `text` (ve varsa `linkText`/`links[].label`) 11 dilin hepsiyle yazilir.
 - `url`, `linkText`: istege bagli; yalniz `https://` baglanti.
 - `links`: istege bagli, birden cok baglanti: `[{"label": {"tr": "...", "en": "..."}, "url": "https://..."}]`. Simdilik yalniz EONpedia bandi okur; digerleri yalniz `url`'yi gosterir.
 - `start`, `end`: istege bagli, `YYYY-AA-GG` (Turkiye saati). Bos = hemen / suresiz.
@@ -46,7 +46,7 @@ Degisiklik birkac dakika icinde (GitHub onbellegi ~5 dk) herkese ulasir; uygulam
 ## Akis
 
 Murat, proje envanteri projesinde Claude'a "X icin duyuru: ..." yazar.
-Claude TR/EN metni hazirlar, onay alinca ilgili dosyayi `main`'e isler ve
+Claude TR/EN metni hazirlar (EONpedia icin diger 9 dilin cevirisini de ekler), onay alinca ilgili dosyayi `main`'e isler ve
 Uygulama Envanteri tablosunda o projenin "Duyuru sistemi" hucresine son duyuruyu yazar.
 
 ## Sablonlar

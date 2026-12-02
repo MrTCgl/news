@@ -2,11 +2,29 @@
   "id": "2026-12-kardes-projeler-3",
   "title": {
     "tr": "Kardeş projeler",
-    "en": "Sister projects"
+    "en": "Sister projects",
+    "de": "Schwesterprojekte",
+    "fr": "Projets frères",
+    "es": "Proyectos hermanos",
+    "pt": "Projetos irmãos",
+    "it": "Progetti fratelli",
+    "ja": "姉妹プロジェクト",
+    "ko": "자매 프로젝트",
+    "ar": "مشاريع شقيقة",
+    "hi": "सहयोगी प्रोजेक्ट"
   },
   "text": {
     "tr": "Neon bir tünelde top yuvarlayıp kelime yakaladığın sakin bir dil oyunu: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nSarkaçla boya akıtıp soyut tablolar üreten bir uygulama: [**PendulArt**](https://pendulart.com)\nTelefonda yağlı, akrilik ve sulu boya ile resim yapma uygulaması: [**Tonvas**](https://tonvas.app)\nŞehirlerin katmanlarını haritada keşfettiren bir site: [**Layers of City**](https://layersofcity.com)",
-    "en": "A calm language game where you roll a ball through a neon tunnel and catch words: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nSwing a pendulum of paint and create abstract art: [**PendulArt**](https://pendulart.com)\nPaint with oils, acrylics and watercolours on your phone: [**Tonvas**](https://tonvas.app)\nExplore the layers of cities on a map: [**Layers of City**](https://layersofcity.com)"
+    "en": "A calm language game where you roll a ball through a neon tunnel and catch words: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nSwing a pendulum of paint and create abstract art: [**PendulArt**](https://pendulart.com)\nPaint with oils, acrylics and watercolours on your phone: [**Tonvas**](https://tonvas.app)\nExplore the layers of cities on a map: [**Layers of City**](https://layersofcity.com)",
+    "de": "Ein ruhiges Sprachspiel: Rolle eine Kugel durch einen Neontunnel und fange Wörter: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nSchwinge ein Farbpendel und erschaffe abstrakte Kunst: [**PendulArt**](https://pendulart.com)\nMale mit Öl, Acryl und Aquarell auf dem Handy: [**Tonvas**](https://tonvas.app)\nEntdecke die Schichten von Städten auf einer Karte: [**Layers of City**](https://layersofcity.com)",
+    "fr": "Un jeu de langue apaisant : fais rouler une balle dans un tunnel néon et attrape des mots: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nBalance un pendule de peinture et crée de l’art abstrait: [**PendulArt**](https://pendulart.com)\nPeins à l’huile, à l’acrylique et à l’aquarelle sur ton téléphone: [**Tonvas**](https://tonvas.app)\nExplore les strates des villes sur une carte: [**Layers of City**](https://layersofcity.com)",
+    "es": "Un juego de idiomas relajante: haz rodar una bola por un túnel de neón y atrapa palabras: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nBalancea un péndulo de pintura y crea arte abstracto: [**PendulArt**](https://pendulart.com)\nPinta al óleo, acrílico y acuarela en tu móvil: [**Tonvas**](https://tonvas.app)\nExplora las capas de las ciudades en un mapa: [**Layers of City**](https://layersofcity.com)",
+    "pt": "Um jogo de idiomas tranquilo: role uma bola por um túnel neon e apanhe palavras: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nBalance um pêndulo de tinta e crie arte abstrata: [**PendulArt**](https://pendulart.com)\nPinte com óleo, acrílico e aquarela no celular: [**Tonvas**](https://tonvas.app)\nExplore as camadas das cidades num mapa: [**Layers of City**](https://layersofcity.com)",
+    "it": "Un rilassante gioco di lingue: fai rotolare una palla in un tunnel al neon e cattura parole: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nFai oscillare un pendolo di colore e crea arte astratta: [**PendulArt**](https://pendulart.com)\nDipingi a olio, acrilico e acquerello sul telefono: [**Tonvas**](https://tonvas.app)\nEsplora gli strati delle città su una mappa: [**Layers of City**](https://layersofcity.com)",
+    "ja": "ネオンのトンネルでボールを転がし、単語をキャッチする癒やしの語学ゲーム：[**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\n絵の具の振り子を揺らして抽象画を描こう：[**PendulArt**](https://pendulart.com)\nスマホで油彩・アクリル・水彩画を描けるアプリ：[**Tonvas**](https://tonvas.app)\n都市の層を地図で探検：[**Layers of City**](https://layersofcity.com)",
+    "ko": "네온 터널에서 공을 굴려 단어를 잡는 편안한 언어 게임: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\n물감 진자를 흔들어 추상화를 만들어 보세요: [**PendulArt**](https://pendulart.com)\n휴대폰에서 유화·아크릴·수채화를 그려 보세요: [**Tonvas**](https://tonvas.app)\n지도에서 도시의 층위를 탐험하세요: [**Layers of City**](https://layersofcity.com)",
+    "ar": "لعبة لغوية هادئة: دحرج كرة عبر نفق نيون والتقط الكلمات: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nحرّك بندول ألوان وابتكر فنًا تجريديًا: [**PendulArt**](https://pendulart.com)\nارسم بالزيت والأكريليك والألوان المائية على هاتفك: [**Tonvas**](https://tonvas.app)\nاستكشف طبقات المدن على الخريطة: [**Layers of City**](https://layersofcity.com)",
+    "hi": "एक सुकूनभरा भाषा खेल: नियॉन सुरंग में गेंद घुमाइए और शब्द पकड़िए: [**LingoBall**](https://play.google.com/store/apps/details?id=com.nabkap.lingoball)\nरंग का पेंडुलम झुलाकर अमूर्त कला बनाइए: [**PendulArt**](https://pendulart.com)\nफ़ोन पर ऑयल, ऐक्रेलिक और जलरंग से चित्र बनाइए: [**Tonvas**](https://tonvas.app)\nनक्शे पर शहरों की परतें खोजिए: [**Layers of City**](https://layersofcity.com)"
   },
   "url": "",
   "linkText": {
