@@ -1,29 +1,29 @@
 {
-  "id": "2026-12-eonpedia-1",
+  "id": "2026-12-3cushionclub-1",
   "title": {
-    "en": "EONpedia",
-    "de": "EONpedia",
-    "fr": "EONpedia",
-    "es": "EONpedia",
-    "it": "EONpedia",
-    "tr": "EONpedia"
+    "en": "3 Cushion Club",
+    "de": "3 Cushion Club",
+    "fr": "3 Cushion Club",
+    "es": "3 Cushion Club",
+    "it": "3 Cushion Club",
+    "tr": "3 Cushion Club"
   },
   "text": {
-    "en": "EONpedia: 13.8 billion years, from the Big Bang to today, on one visual timeline.",
-    "de": "EONpedia: 13,8 Milliarden Jahre, vom Urknall bis heute, auf einer anschaulichen Zeitleiste.",
-    "fr": "EONpedia : 13,8 milliards d’années, du Big Bang à aujourd’hui, sur une frise chronologique visuelle.",
-    "es": "EONpedia: 13 800 millones de años, del Big Bang a hoy, en una línea de tiempo visual.",
-    "it": "EONpedia: 13,8 miliardi di anni, dal Big Bang a oggi, su una linea del tempo visiva.",
-    "tr": "EONpedia: Büyük Patlama'dan bugüne 13,8 milyar yıl, tek bir görsel zaman çizgisinde."
+    "en": "3 Cushion Club: three-cushion billiards with real physics. Play online or against the computer.",
+    "de": "3 Cushion Club: Dreiband-Billard mit echter Physik. Spiele online oder gegen den Computer.",
+    "fr": "3 Cushion Club : billard trois bandes avec une physique réaliste. Joue en ligne ou contre l’ordinateur.",
+    "es": "3 Cushion Club: billar a tres bandas con física real. Juega en línea o contra la computadora.",
+    "it": "3 Cushion Club: biliardo a tre sponde con fisica reale. Gioca online o contro il computer.",
+    "tr": "3 Cushion Club: gerçek fizikle üç bant bilardo. Çevrim içi ya da bilgisayara karşı oyna."
   },
-  "url": "https://eonpedia.com",
+  "url": "https://play.google.com/store/apps/details?id=com.mrtcgl.threecushionclub",
   "linkText": {
-    "en": "Visit",
-    "de": "Ansehen",
-    "fr": "Découvrir",
-    "es": "Visitar",
-    "it": "Visita",
-    "tr": "Göz at"
+    "en": "Get it",
+    "de": "Holen",
+    "fr": "Installer",
+    "es": "Descargar",
+    "it": "Scarica",
+    "tr": "İndir"
   },
   "start": "",
   "end": ""
