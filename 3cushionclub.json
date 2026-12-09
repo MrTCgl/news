@@ -1,9 +1,42 @@
 {
-  "id": "",
-  "title": { "tr": "", "en": "" },
-  "text": { "tr": "", "en": "" },
-  "url": "",
-  "linkText": { "tr": "", "en": "" },
-  "start": "",
-  "end": ""
+  "id": "2026-12-09-surum-0932",
+  "title": {
+    "tr": "Yeni sürüm: yeni masalar ve sıralama",
+    "en": "New version: new tables and rankings",
+    "es": "Nueva versión: mesas nuevas y clasificación",
+    "de": "Neue Version: neue Tische und Ranglisten",
+    "fr": "Nouvelle version : nouvelles tables et classements",
+    "it": "Nuova versione: nuovi tavoli e classifiche",
+    "pt": "Nova versão: mesas novas e ranking",
+    "ko": "새 버전: 새 테이블과 순위",
+    "ja": "新バージョン：新しいテーブルとランキング",
+    "vi": "Phiên bản mới: bàn mới và bảng xếp hạng"
+  },
+  "text": {
+    "tr": "Altı yeni kulüp masası, takılınca usta seviyesinde otomatik vuruş ve yeni hazır mesajlar geldi. Ayarlar'daki Sıralama'da dünya ve ülke listesinde yerini gör, o an oyunda olanları maça davet et.",
+    "en": "Six new club tables, a master-level automatic shot when you're stuck, and new quick messages. Open Ranking in the settings to see your place in the world and country lists, and invite players who are online right now to a match.",
+    "es": "Seis mesas de club nuevas, un tiro automático de nivel maestro cuando te atascas y nuevos mensajes rápidos. Abre Clasificación en los ajustes para ver tu puesto mundial y en tu país, e invita a una partida a quien esté conectado ahora.",
+    "de": "Sechs neue Clubtische, ein automatischer Stoß auf Meisterniveau, wenn du nicht weiterweißt, und neue Schnellnachrichten. Öffne Rangliste in den Einstellungen, sieh deinen Platz weltweit und im Land und lade Spieler, die gerade online sind, zu einem Spiel ein.",
+    "fr": "Six nouvelles tables de club, un coup automatique de niveau maître quand tu bloques et de nouveaux messages rapides. Ouvre Classement dans les réglages pour voir ta place mondiale et nationale, et invite à un match les joueurs en ligne en ce moment.",
+    "it": "Sei nuovi tavoli da club, un tiro automatico di livello maestro quando sei bloccato e nuovi messaggi rapidi. Apri Classifica nelle impostazioni per vedere il tuo posto nel mondo e nel tuo paese, e invita a una partita chi è online ora.",
+    "pt": "Seis novas mesas de clube, uma tacada automática de nível mestre quando você travar e novas mensagens rápidas. Abra Ranking nas configurações para ver sua posição mundial e no seu país, e convide para uma partida quem está online agora.",
+    "ko": "새 클럽 테이블 6종, 막힐 때 쓰는 마스터급 자동 샷, 새 빠른 메시지가 추가되었습니다. 설정의 순위에서 세계와 국가 순위를 확인하고, 지금 접속 중인 플레이어를 경기에 초대해 보세요.",
+    "ja": "新しいクラブテーブル6種、困ったときのマスター級オートショット、新しいクイックメッセージを追加しました。設定のランキングで世界と国内の順位を確認し、今オンラインのプレイヤーを対戦に招待できます。",
+    "vi": "Sáu bàn câu lạc bộ mới, cú đánh tự động cấp bậc thầy khi bạn bí, và tin nhắn nhanh mới. Mở Xếp hạng trong cài đặt để xem vị trí của bạn trên thế giới và trong nước, và mời người đang online vào trận."
+  },
+  "url": "https://play.google.com/store/apps/details?id=com.mrtcgl.threecushionclub",
+  "linkText": {
+    "tr": "Güncelle",
+    "en": "Update",
+    "es": "Actualizar",
+    "de": "Aktualisieren",
+    "fr": "Mettre à jour",
+    "it": "Aggiorna",
+    "pt": "Atualizar",
+    "ko": "업데이트",
+    "ja": "アップデート",
+    "vi": "Cập nhật"
+  },
+  "start": "2026-12-09",
+  "end": "2026-12-31"
 }
