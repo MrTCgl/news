@@ -1,42 +1,21 @@
 {
-  "id": "2026-12-13-surum-0938",
+  "id": "2026-12-14-chao-viet-nam",
   "title": {
-    "tr": "Yeni sürüm yayında",
-    "en": "New version available",
-    "es": "Nueva versión disponible",
-    "de": "Neue Version verfügbar",
-    "fr": "Nouvelle version disponible",
-    "it": "Nuova versione disponibile",
-    "pt": "Nova versão disponível",
-    "ko": "새 버전 출시",
-    "ja": "新バージョン公開",
-    "vi": "Đã có phiên bản mới"
+    "vi": "Xin chào!",
+    "en": "Thank you!",
+    "tr": "Teşekkürler!"
   },
   "text": {
-    "tr": "Lütfen yeni sürümü indiriniz.",
-    "en": "Please download the new version.",
-    "es": "Por favor, descarga la nueva versión.",
-    "de": "Bitte lade die neue Version herunter.",
-    "fr": "Merci de télécharger la nouvelle version.",
-    "it": "Scarica la nuova versione.",
-    "pt": "Por favor, baixe a nova versão.",
-    "ko": "새 버전을 다운로드해 주세요.",
-    "ja": "新しいバージョンをダウンロードしてください。",
-    "vi": "Vui lòng tải phiên bản mới."
+    "vi": "Cảm ơn bạn đã chơi 3 Cushion Club. Thật vui khi có những người bạn Việt Nam yêu bida 3 băng!\nNếu bạn thích trò chơi, hãy chia sẻ với bạn bè nhé.",
+    "en": "Thank you for playing 3 Cushion Club!\nIf you enjoy the game, please share it with your friends.",
+    "tr": "3 Cushion Club'ı oynadığın için teşekkürler!\nOyunu beğendiysen arkadaşlarınla paylaş."
   },
-  "url": "https://play.google.com/store/apps/details?id=com.mrtcgl.threecushionclub",
+  "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.mrtcgl.threecushionclub",
   "linkText": {
-    "tr": "Güncelle",
-    "en": "Update",
-    "es": "Actualizar",
-    "de": "Aktualisieren",
-    "fr": "Mettre à jour",
-    "it": "Aggiorna",
-    "pt": "Atualizar",
-    "ko": "업데이트",
-    "ja": "アップデート",
-    "vi": "Cập nhật"
+    "vi": "Chia sẻ",
+    "en": "Share",
+    "tr": "Paylaş"
   },
-  "start": "2026-12-13",
-  "end": "2026-12-31"
+  "start": "",
+  "end": ""
 }
