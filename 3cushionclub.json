@@ -1,27 +1,42 @@
 {
-  "id": "",
+  "id": "2026-12-paylas",
   "title": {
-    "vi": "Xin chào!",
     "en": "Thank you!",
     "tr": "Teşekkürler!",
     "es": "¡Hola!",
-    "ko": "안녕하세요!"
+    "de": "Danke!",
+    "fr": "Merci !",
+    "it": "Grazie!",
+    "pt": "Obrigado!",
+    "ko": "안녕하세요!",
+    "ja": "ありがとうございます！",
+    "vi": "Xin chào!"
   },
   "text": {
-    "vi": "Cảm ơn bạn đã chơi 3 Cushion Club. Thật vui khi có những người bạn Việt Nam yêu bida 3 băng!\nNếu bạn thích trò chơi, hãy chia sẻ với bạn bè nhé.",
     "en": "Thank you for playing 3 Cushion Club!\nIf you enjoy the game, please share it with your friends.",
     "tr": "3 Cushion Club'ı oynadığın için teşekkürler!\nOyunu beğendiysen arkadaşlarınla paylaş.",
     "es": "Gracias por jugar a 3 Cushion Club. ¡Nos alegra mucho tener amigos en Colombia y en todo el mundo que aman el billar a tres bandas!\nSi te gusta el juego, compártelo con tus amigos.",
-    "ko": "3 Cushion Club을 플레이해 주셔서 감사합니다. 3쿠션을 사랑하는 한국 친구들이 있어 정말 기쁩니다!\n게임이 마음에 드셨다면 친구들과 공유해 주세요."
+    "de": "Danke, dass du 3 Cushion Club spielst!\nWenn dir das Spiel gefällt, teile es mit deinen Freunden.",
+    "fr": "Merci de jouer à 3 Cushion Club !\nSi le jeu te plaît, partage-le avec tes amis.",
+    "it": "Grazie per giocare a 3 Cushion Club!\nSe il gioco ti piace, condividilo con i tuoi amici.",
+    "pt": "Obrigado por jogar 3 Cushion Club!\nSe você gosta do jogo, compartilhe com seus amigos.",
+    "ko": "3 Cushion Club을 플레이해 주셔서 감사합니다. 3쿠션을 사랑하는 한국 친구들이 있어 정말 기쁩니다!\n게임이 마음에 드셨다면 친구들과 공유해 주세요.",
+    "ja": "3 Cushion Club をプレイしていただき、ありがとうございます！\n気に入っていただけたら、ぜひ友だちにシェアしてください。",
+    "vi": "Cảm ơn bạn đã chơi 3 Cushion Club. Thật vui khi có những người bạn Việt Nam yêu bida 3 băng!\nNếu bạn thích trò chơi, hãy chia sẻ với bạn bè nhé."
   },
-  "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.mrtcgl.threecushionclub",
+  "url": "share",
   "linkText": {
-    "vi": "Chia sẻ",
     "en": "Share",
     "tr": "Paylaş",
     "es": "Compartir",
-    "ko": "공유하기"
+    "de": "Teilen",
+    "fr": "Partager",
+    "it": "Condividi",
+    "pt": "Compartilhar",
+    "ko": "공유하기",
+    "ja": "シェア",
+    "vi": "Chia sẻ"
   },
-  "start": "",
+  "start": "2026-12-19",
   "end": ""
 }
