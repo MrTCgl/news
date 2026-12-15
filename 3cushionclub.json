@@ -1,42 +1,19 @@
 {
-  "id": "2026-12-paylas",
+  "id": "2026-12-15-tesekkur-guncelle",
   "title": {
     "en": "Thank you!",
-    "tr": "Teşekkürler!",
-    "es": "¡Hola!",
-    "de": "Danke!",
-    "fr": "Merci !",
-    "it": "Grazie!",
-    "pt": "Obrigado!",
-    "ko": "안녕하세요!",
-    "ja": "ありがとうございます！",
-    "vi": "Xin chào!"
+    "vi": "Cảm ơn bạn!",
+    "pt": "Muito obrigado!",
+    "es": "¡Muchas gracias!"
   },
   "text": {
-    "en": "Thank you for playing 3 Cushion Club!\nIf you enjoy the game, please share it with your friends.",
-    "tr": "3 Cushion Club'ı oynadığın için teşekkürler!\nOyunu beğendiysen arkadaşlarınla paylaş.",
-    "es": "Gracias por jugar a 3 Cushion Club. ¡Nos alegra mucho tener amigos en Colombia y en todo el mundo que aman el billar a tres bandas!\nSi te gusta el juego, compártelo con tus amigos.",
-    "de": "Danke, dass du 3 Cushion Club spielst!\nWenn dir das Spiel gefällt, teile es mit deinen Freunden.",
-    "fr": "Merci de jouer à 3 Cushion Club !\nSi le jeu te plaît, partage-le avec tes amis.",
-    "it": "Grazie per giocare a 3 Cushion Club!\nSe il gioco ti piace, condividilo con i tuoi amici.",
-    "pt": "Obrigado por jogar 3 Cushion Club!\nSe você gosta do jogo, compartilhe com seus amigos.",
-    "ko": "3 Cushion Club을 플레이해 주셔서 감사합니다. 3쿠션을 사랑하는 한국 친구들이 있어 정말 기쁩니다!\n게임이 마음에 드셨다면 친구들과 공유해 주세요.",
-    "ja": "3 Cushion Club をプレイしていただき、ありがとうございます！\n気に入っていただけたら、ぜひ友だちにシェアしてください。",
-    "vi": "Cảm ơn bạn đã chơi 3 Cushion Club. Thật vui khi có những người bạn Việt Nam yêu bida 3 băng!\nNếu bạn thích trò chơi, hãy chia sẻ với bạn bè nhé."
+    "en": "Thank you for playing 3 Cushion Club. We are so happy to have friends all over the world who love three-cushion billiards!\nA new version is now available. If you haven't updated yet, please update the game on Google Play.",
+    "vi": "Cảm ơn bạn đã đồng hành cùng 3 Cushion Club. Thật vui khi có những người bạn Việt Nam yêu bida 3 băng!\nPhiên bản mới đã có. Nếu bạn chưa cập nhật, mong bạn vui lòng cập nhật trò chơi trên Google Play.",
+    "pt": "Obrigado por jogar 3 Cushion Club. É uma alegria ter amigos em Portugal e no Brasil que amam o bilhar às três tabelas!\nJá está disponível uma nova versão. Se ainda não o fez, pedimos a gentileza de atualizar o jogo no Google Play.",
+    "es": "Gracias por jugar a 3 Cushion Club. ¡Nos alegra mucho tener amigos en Colombia y en todo el mundo que aman el billar a tres bandas!\nYa está disponible una nueva versión. Si aún no lo has hecho, te pedimos amablemente que actualices el juego en Google Play."
   },
-  "url": "share",
-  "linkText": {
-    "en": "Share",
-    "tr": "Paylaş",
-    "es": "Compartir",
-    "de": "Teilen",
-    "fr": "Partager",
-    "it": "Condividi",
-    "pt": "Compartilhar",
-    "ko": "공유하기",
-    "ja": "シェア",
-    "vi": "Chia sẻ"
-  },
-  "start": "2026-12-19",
-  "end": ""
+  "url": "https://play.google.com/store/apps/details?id=com.mrtcgl.threecushionclub",
+  "linkText": { "en": "Update", "vi": "Cập nhật", "pt": "Atualizar", "es": "Actualizar" },
+  "start": "2026-12-15",
+  "end": "2026-12-18"
 }
