@@ -1,29 +1,42 @@
 {
-  "id": "2026-12-online-nasil",
+  "id": "2026-12-paylas",
   "title": {
-    "en": "How to play online",
-    "tr": "Online nasıl oynanır?",
-    "es": "Cómo jugar en línea",
-    "de": "So spielst du online",
-    "fr": "Comment jouer en ligne",
-    "it": "Come giocare online",
-    "pt": "Como jogar online",
-    "ko": "온라인 대전 방법",
-    "ja": "オンライン対戦のしかた",
-    "vi": "Cách chơi trực tuyến"
+    "en": "Thank you!",
+    "tr": "Teşekkürler!",
+    "es": "¡Hola!",
+    "de": "Danke!",
+    "fr": "Merci !",
+    "it": "Grazie!",
+    "pt": "Obrigado!",
+    "ko": "안녕하세요!",
+    "ja": "ありがとうございます！",
+    "vi": "Xin chào!"
   },
   "text": {
-    "en": "1. Tap “Online” on the home screen.\n2. Tap “Continue with Google” and choose your account. You only need to do this once.\n3. Tap “Find an opponent (ranked)”, or tap “Create a room” and send the code to a friend. Your friend joins with “Join with a code”.\nWhile searching, you can tap “Play the virtual opponent while waiting”. The game will tell you when an opponent is found.",
-    "tr": "1. Ana ekranda “Online” düğmesine dokun.\n2. “Google ile devam et”e dokun ve hesabını seç. Bunu bir kez yapman yeterli.\n3. “Rakip bul (puanlı)” ile rakip ara ya da “Oda aç” deyip kodu arkadaşına gönder. Arkadaşın “Kodla katıl” ile gelir.\nRakip aranırken “Beklerken sanal rakiple oyna”ya dokunabilirsin. Rakip bulununca oyun sana haber verir.",
-    "es": "1. Toca “En línea” en la pantalla de inicio.\n2. Toca “Continuar con Google” y elige tu cuenta. Solo hace falta una vez.\n3. Toca “Buscar rival (clasificatoria)”, o toca “Crear sala” y envía el código a un amigo. Tu amigo entra con “Unirse con código”.\nMientras buscas, puedes tocar “Juega contra la IA mientras esperas”. El juego te avisará cuando encuentre un rival.",
-    "de": "1. Tippe auf dem Startbildschirm auf „Online“.\n2. Tippe auf „Weiter mit Google“ und wähle dein Konto. Das ist nur einmal nötig.\n3. Tippe auf „Gegner suchen (Rangliste)“ oder auf „Raum erstellen“ und schicke den Code an einen Freund. Dein Freund kommt mit „Mit Code beitreten“ dazu.\nWährend der Suche kannst du auf „Spiel gegen den Computer, während du wartest“ tippen. Das Spiel sagt dir Bescheid, sobald ein Gegner gefunden ist.",
-    "fr": "1. Touche « En ligne » sur l'écran d'accueil.\n2. Touche « Continuer avec Google » et choisis ton compte. Il suffit de le faire une fois.\n3. Touche « Trouver un adversaire (classé) », ou touche « Créer une salle » et envoie le code à un ami. Ton ami rejoint avec « Rejoindre avec un code ».\nPendant la recherche, tu peux toucher « Joue contre l'ordinateur en attendant ». Le jeu te prévient dès qu'un adversaire est trouvé.",
-    "it": "1. Tocca “Online” nella schermata iniziale.\n2. Tocca “Continua con Google” e scegli il tuo account. Basta farlo una volta.\n3. Tocca “Trova un avversario (classificata)”, oppure tocca “Crea una stanza” e manda il codice a un amico. Il tuo amico entra con “Entra con un codice”.\nDurante la ricerca puoi toccare “Gioca col computer mentre aspetti”. Il gioco ti avvisa quando trova un avversario.",
-    "pt": "1. Toque em “Online” na tela inicial.\n2. Toque em “Continuar com o Google” e escolha sua conta. Basta fazer isso uma vez.\n3. Toque em “Achar adversário (ranqueada)”, ou toque em “Criar sala” e envie o código a um amigo. Seu amigo entra com “Entrar com código”.\nEnquanto procura, você pode tocar em “Jogue contra a IA enquanto espera”. O jogo avisa quando encontrar um adversário.",
-    "ko": "1. 첫 화면에서 ‘온라인’을 누르세요.\n2. ‘Google로 계속하기’를 누르고 계정을 고르세요. 한 번만 하면 됩니다.\n3. ‘상대 찾기 (랭크)’를 누르거나, ‘방 만들기’를 눌러 코드를 친구에게 보내세요. 친구는 ‘코드로 참가’로 들어옵니다.\n상대를 찾는 동안 ‘기다리는 동안 컴퓨터와 대전’을 누를 수 있습니다. 상대가 나타나면 게임이 알려 드립니다.",
-    "ja": "1. ホーム画面で「オンライン」をタップします。\n2. 「Googleで続ける」をタップしてアカウントを選びます。最初の一回だけで大丈夫です。\n3. 「対戦相手を探す（ランク）」をタップするか、「ルームを作る」でコードを友達に送ります。友達は「コードで参加」から入れます。\n検索中は「待つ間にコンピューターと対戦」で遊べます。相手が見つかるとお知らせします。",
-    "vi": "1. Ở màn hình chính, chạm “Trực tuyến”.\n2. Chạm “Tiếp tục với Google” và chọn tài khoản. Chỉ cần làm một lần.\n3. Chạm “Tìm đối thủ (xếp hạng)”, hoặc chạm “Tạo phòng” rồi gửi mã cho bạn bè. Bạn của bạn vào bằng “Vào bằng mã”.\nTrong lúc tìm, bạn có thể chạm “Chơi với máy trong lúc chờ”. Trò chơi sẽ báo khi tìm được đối thủ."
+    "en": "Thank you for playing 3 Cushion Club!\nIf you enjoy the game, please share it with your friends.",
+    "tr": "3 Cushion Club'ı oynadığın için teşekkürler!\nOyunu beğendiysen arkadaşlarınla paylaş.",
+    "es": "Gracias por jugar a 3 Cushion Club. ¡Nos alegra mucho tener amigos en Colombia y en todo el mundo que aman el billar a tres bandas!\nSi te gusta el juego, compártelo con tus amigos.",
+    "de": "Danke, dass du 3 Cushion Club spielst!\nWenn dir das Spiel gefällt, teile es mit deinen Freunden.",
+    "fr": "Merci de jouer à 3 Cushion Club !\nSi le jeu te plaît, partage-le avec tes amis.",
+    "it": "Grazie per giocare a 3 Cushion Club!\nSe il gioco ti piace, condividilo con i tuoi amici.",
+    "pt": "Obrigado por jogar 3 Cushion Club!\nSe você gosta do jogo, compartilhe com seus amigos.",
+    "ko": "3 Cushion Club을 플레이해 주셔서 감사합니다. 3쿠션을 사랑하는 한국 친구들이 있어 정말 기쁩니다!\n게임이 마음에 드셨다면 친구들과 공유해 주세요.",
+    "ja": "3 Cushion Club をプレイしていただき、ありがとうございます！\n気に入っていただけたら、ぜひ友だちにシェアしてください。",
+    "vi": "Cảm ơn bạn đã chơi 3 Cushion Club. Thật vui khi có những người bạn Việt Nam yêu bida 3 băng!\nNếu bạn thích trò chơi, hãy chia sẻ với bạn bè nhé."
   },
-  "start": "2026-12-17",
-  "end": "2026-12-21"
+  "url": "share",
+  "linkText": {
+    "en": "Share",
+    "tr": "Paylaş",
+    "es": "Compartir",
+    "de": "Teilen",
+    "fr": "Partager",
+    "it": "Condividi",
+    "pt": "Compartilhar",
+    "ko": "공유하기",
+    "ja": "シェア",
+    "vi": "Chia sẻ"
+  },
+  "start": "2026-12-22",
+  "end": ""
 }
