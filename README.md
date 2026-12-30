@@ -16,6 +16,7 @@ Public announcement files and privacy policies for MrTCgl apps.
 | `nabkap.json` | NabKap | Acilista popup |
 | `lingoball.json` | LingoBall | Acilista popup |
 | `3cushionclub.json` | 3 Cushion Club | Acilista popup |
+| `pofu.json` | Pofu (Android) | 0.28 ve oncesinde balonda; `surum` = Play'deki surum kodu, 0.26+ okur. 0.29+ duyurusu sunucudan gelir |
 
 Uygulamalar dosyayi su adresten okur:
 `https://raw.githubusercontent.com/MrTCgl/news/main/<proje>.json`
